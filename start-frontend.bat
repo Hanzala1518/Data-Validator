@@ -6,5 +6,7 @@ echo.
 echo Frontend will be available at: http://localhost:5000
 echo.
 
+cd /d "%~dp0"
+set PYTHONPATH=%cd%
 call venv\Scripts\activate.bat
-streamlit run frontend/app.py --server.port 5000 --server.address 0.0.0.0
+python -m streamlit run frontend/app.py --server.port 5000 --server.address 0.0.0.0
