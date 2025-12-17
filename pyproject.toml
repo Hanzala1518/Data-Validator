@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provider-data-validator"
+version = "0.1.0"
+description = "AI-powered healthcare provider data validation system with Supabase"
+requires-python = ">=3.10"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "fastapi>=0.124.4",
+    "httpx>=0.28.1",
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "pdf2image>=1.17.0",
+    "pillow>=12.0.0",
+    "plotly>=6.5.0",
+    "psycopg2-binary>=2.9.11",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.12.0",
+    "pytesseract>=0.3.13",
+    "pytest>=9.0.2",
+    "python-dotenv>=1.2.1",
+    "python-multipart>=0.0.20",
+    "rapidfuzz>=3.14.3",
+    "reportlab>=4.4.6",
+    "requests>=2.32.5",
+    "streamlit>=1.52.1",
+    "streamlit-aggrid>=1.2.1",
+    "uvicorn>=0.38.0",
+]
+
+[tool.setuptools]
+packages = ["backend", "frontend"]
+include-package-data = true
